@@ -19,7 +19,7 @@ const DEFAULT_CV_DATA = {
     bio1:
       "Saya sedang berlatih untuk membuat sebuah aplikasi game. Saya dapat memahami pemrograman.",
     bio2:
-      "hmmmm tulis apa lagi ya??? yang pasti biodata sendiri sih....",
+      "halooo guyssss..",
     bio3:
       "ini juga diisi biodata sendiri ya....",
     highlights: [
