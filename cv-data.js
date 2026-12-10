@@ -61,7 +61,7 @@ const DEFAULT_CV_DATA = {
       period: "Juli 2026 – Sekarang",
       type: "Full-time • Terbaru",
       summary:
-        "Memimpin tim beranggotakan 7 engineer dalam merancang platform AI Workspace dan Design System generasi terbaru dengan interaksi real-time berlatensi rendah.",
+        "Instruktur yang membimbing mahasiswa yang ingin mengenal dunia pemrograman.",
       tech: ["TypeScript", "Next.js", "Node.js", "HTML5 Canvas", "WebSockets", "PostgreSQL", "Docker"],
       metrics: [
         { value: "+48%", label: "Retensi Pengguna" },
@@ -69,9 +69,9 @@ const DEFAULT_CV_DATA = {
         { value: "120K+", label: "Pengguna Aktif/Bln" }
       ],
       achievements: [
-        "Merancang arsitektur Design System internal yang memangkas waktu rilis fitur baru hingga 40%.",
-        "Mengimplementasikan visualisasi data interaktif berbasis Canvas & GPU acceleration pada 60fps.",
-        "Mengoptimalkan pipeline API & caching Redis sehingga latensi rata-rata turun dari 320ms ke 75ms."
+        ".....................",
+        ".......................",
+        "......................."
       ],
       // Slide terbaru & pencapaian di dalam pengalaman ini
       slides: [
@@ -280,10 +280,10 @@ const DEFAULT_CV_DATA = {
 
   education: [
     {
-      degree: "S1 Teknik Informatika",
-      school: "Institut Teknologi Bandung (ITB)",
-      period: "2016 – 2020",
-      detail: "Fokus pada Rekayasa Perangkat Lunak & Interaksi Manusia-Komputer (IMK). Lulus dengan predikat Cum Laude (IPK 3.78/4.00)."
+      degree: "D4 Teknologi Rekayasa Mekatronika",
+      school: "Politeknik Industri ATMI Cikarang",
+      period: "2019 – 2023",
+      detail: "Fokus pada Rekayasa Mekatronika. Lulus dengan predikat..... (IPK 3.../4.00)."
     }
   ],
 
